@@ -12,7 +12,7 @@ The Lunar Lander Training is a project idea I borrowed from the internet about t
 
 I didn't just take the exact framework from the internet and copy it. The method of reinforcement learning is used by companies such as Tesla for their Optimus robots. Reward shaping means adding extra rewards or penalties during training to guide the learner. I used a small version of that idea here: a limited bonus or penalty during training. For the comparison, I used only the game's own raw score. I decided to put my own spin on it by introducing unpredictable weather in the form of different wind speeds to see how the rocket landing would differ between a neural network in calm weather, a neural network in wind and a neural network in wind plus a small training bonus. The hand-written pilot from the early videos is separate from those three and was not coded by me.
 
-> **Main Question:** How does an untrained neural network piloting a rocket differ from a trained one?
+> **Main Question:** Can a trained pilot land in wind it can't see coming?
 
 ## Demo video
 
@@ -164,7 +164,7 @@ runs/                         Saved networks (made on your computer)
 - The wind is simulated. It is a push and a twist inside the game, not real weather on a real rocket.
 - Landing success was not the main comparison. The main numbers are game scores, and a higher score does not always mean more landings.
 - One seed failed even in calm air: the third calm network averaged only 7.8 points there. With only three seeds, one bad run moves an average a lot. Without it, shaped would still lead in every weather (only barely in calm air), but calm would be slightly ahead of random wind in severe wind (117.2 against 112.5).
-- There is no untrained neural network in the score test, so these results compare trained networks with each other and do not fully answer the main question.
+- There is no untrained neural network in the score test, so these results only compare trained networks with each other.
 
 ## What I learned
 

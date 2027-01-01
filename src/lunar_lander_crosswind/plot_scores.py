@@ -45,7 +45,7 @@ def draw(scores: dict, theme: dict, path: Path) -> None:
     ax.set_facecolor(theme["background"])
 
     ax.plot([-0.15, 4.35], [200, 200], color=theme["quiet"], linestyle=(0, (4, 4)), linewidth=1)
-    ax.text(4.3, 205, "200 = solved", color=theme["quiet"], ha="right", fontsize=11)
+    ax.text(4.3, 205, "200 points", color=theme["quiet"], ha="right", fontsize=11)
 
     # Nudge each setup sideways a little so its seed dots do not hide the others.
     for nudge, condition in zip((-0.07, 0, 0.07), NAMES):
