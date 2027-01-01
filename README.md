@@ -16,7 +16,11 @@ I didn't just take the exact framework from the internet and copy it. The method
 
 ## Demo video
 
-[Download the demo video (MP4, 1 minute 6 seconds)](media/lunar-lander-readme-demo-vo.mp4?raw=true)
+
+
+https://github.com/user-attachments/assets/dfab092b-efa6-4827-991a-9de7ec3ef618
+
+
 
 _Voiced demo of the middle severe-wind flights._
 
