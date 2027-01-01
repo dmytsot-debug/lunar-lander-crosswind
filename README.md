@@ -4,7 +4,8 @@
 
 The Lunar Lander Training is a project idea I borrowed from the internet about training a simulated rocket piloted by a neural network to land properly in Gymnasium LunarLander-v3. Box2D is the physics engine. The project uses reinforcement learning to train a small neural network that starts with random weights and learns with PPO from the stable-baselines3 library to teach it how to land the rocket over thousands of iterations. The game score adds and subtracts points for height, speed, tilt, fuel, and landing or crashing the rocket.
 
-I didn't just take the exact framework from the internet and copy it. I decided to put my own spin on it by introducing unpredictable weather in the form of different wind speeds to see how the rocket landing would differ between a neural network in calm weather, a neural network in wind and a neural network in wind plus a small training bonus. The hand-written pilot from the early videos is separate from those three.
+I didn't just take the exact framework from the internet and copy it. The method of reinforcement learning is used by companies such as Tesla for their Optimus robots. Reward shaping means adding extra rewards or penalties during training to guide the learner. I used a small version of that idea here: a limited bonus or penalty during training. For the comparison, I used only the game's own raw score. I decided to put my own spin on it by introducing unpredictable weather in the form of different wind speeds to see how the rocket landing would differ between a neural network in calm weather, a neural network in wind and a neural network in wind plus a small training bonus. The hand-written pilot from the early videos is separate from those three and was not coded by me.
+
 
 > **Main Question:** How does an untrained neural network piloting a rocket differ from a trained one?
 
@@ -29,7 +30,7 @@ One flight is a loop:
 
 ```mermaid
 flowchart LR
-    A["Observation<br/>8 numbers"] --> B["Neural network<br/>(the policy)"]
+    A["Observation<br/>(8 numbers)"] --> B["Neural network<br/>(the policy)"]
     B --> C["Action<br/>1 of 4 engine choices"]
     C --> D["Box2D moves<br/>the lander"]
     D --> E["Reward<br/>points"]
@@ -77,7 +78,9 @@ I also counted landings for the seed 0 networks in severe wind. The calm one lan
 
 ## Demo video
 
-_Placeholder: the demo video will go here. The finished file is not ready yet._
+[Watch the demo video (MP4, 1 minute 6 seconds)](media/lunar-lander-readme-demo-vo.mp4)
+
+_Voiced demo of the middle severe-wind flights._
 
 A video only shows single flights. One flight is an example, not the evaluation.
 
