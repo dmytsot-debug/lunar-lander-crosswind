@@ -1,7 +1,7 @@
 [project]
 name = "lunar-lander-crosswind"
 version = "0.1.0"
-description = "Add your description here"
+description = "Training a simulated lander with PPO in calm air, random wind, and wind plus a small training bonus"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
