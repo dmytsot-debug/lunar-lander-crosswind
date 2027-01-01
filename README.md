@@ -123,6 +123,9 @@ uv run python -m lunar_lander_crosswind.plot_scores
 
 # Record one severe-wind flight each for a calm network and a shaped network
 uv run python -m lunar_lander_crosswind.record_trained
+
+# Count landings for the seed 0 networks in severe wind and record each one's middle flight
+uv run python -m lunar_lander_crosswind.count_landings
 ```
 
 The saved networks go in `runs/`, which Git does not store, so on a fresh copy you have to train before you can test or record.
@@ -155,6 +158,7 @@ src/lunar_lander_crosswind/   The code
   rewards.py                  The small training bonus
   train_experiment.py         Trains the nine networks
   evaluate.py                 Tests them in five weathers
+  count_landings.py           Counts landings in severe wind
   plot_scores.py              Draws the score chart
 tests/                        Checks for the wind and the bonus
 results/                      Score tables
